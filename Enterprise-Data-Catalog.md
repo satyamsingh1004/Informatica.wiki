@@ -1,6 +1,6 @@
 * EDC enables you to seamlessly discover, understand, and govern your data assets 
 
 # Plan
-## Readiness Assessment
+## Data Governance Readiness Assessment 
 
 ### Customer Readiness 
